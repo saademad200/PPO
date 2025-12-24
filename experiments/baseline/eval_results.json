@@ -1,0 +1,157 @@
+{
+  "config_name": "baseline",
+  "final_mean_reward": 210.80231254138818,
+  "final_std_reward": 92.59420236903468,
+  "eval_history": [
+    {
+      "timestep": 10240,
+      "mean_reward": -1084.0968949046373,
+      "std_reward": 892.4457422139717
+    },
+    {
+      "timestep": 20480,
+      "mean_reward": -1028.7687118263448,
+      "std_reward": 435.12532477062734
+    },
+    {
+      "timestep": 30720,
+      "mean_reward": -101.18848430879454,
+      "std_reward": 116.52284980332844
+    },
+    {
+      "timestep": 40960,
+      "mean_reward": -114.69462738635723,
+      "std_reward": 39.586992050150414
+    },
+    {
+      "timestep": 51200,
+      "mean_reward": -106.04071533191328,
+      "std_reward": 138.50026812806254
+    },
+    {
+      "timestep": 61440,
+      "mean_reward": -54.651415135265665,
+      "std_reward": 91.7712045821957
+    },
+    {
+      "timestep": 71680,
+      "mean_reward": 121.44390850994205,
+      "std_reward": 118.62530704658951
+    },
+    {
+      "timestep": 81920,
+      "mean_reward": 199.710428658557,
+      "std_reward": 53.8041492965104
+    },
+    {
+      "timestep": 90112,
+      "mean_reward": 128.14187004019772,
+      "std_reward": 112.7130170242216
+    },
+    {
+      "timestep": 100352,
+      "mean_reward": 203.11771056119096,
+      "std_reward": 68.18346895826598
+    },
+    {
+      "timestep": 110592,
+      "mean_reward": 159.39607072646302,
+      "std_reward": 77.61148274394019
+    },
+    {
+      "timestep": 120832,
+      "mean_reward": 156.06467468431998,
+      "std_reward": 90.52735413337689
+    },
+    {
+      "timestep": 131072,
+      "mean_reward": 130.8000486940885,
+      "std_reward": 111.34064980931792
+    },
+    {
+      "timestep": 141312,
+      "mean_reward": 109.25382466135093,
+      "std_reward": 105.17315345548279
+    },
+    {
+      "timestep": 151552,
+      "mean_reward": 37.17124791830047,
+      "std_reward": 114.79568979414177
+    },
+    {
+      "timestep": 161792,
+      "mean_reward": 167.30723739974752,
+      "std_reward": 99.77690990139222
+    },
+    {
+      "timestep": 172032,
+      "mean_reward": 50.84638014041976,
+      "std_reward": 89.31587861204099
+    },
+    {
+      "timestep": 180224,
+      "mean_reward": 133.04235738186128,
+      "std_reward": 113.08592878133403
+    },
+    {
+      "timestep": 190464,
+      "mean_reward": 45.447582652294386,
+      "std_reward": 126.14413294930446
+    },
+    {
+      "timestep": 200704,
+      "mean_reward": 62.19919063743439,
+      "std_reward": 106.07132340885501
+    },
+    {
+      "timestep": 210944,
+      "mean_reward": 135.64772806900794,
+      "std_reward": 114.80439532182
+    },
+    {
+      "timestep": 221184,
+      "mean_reward": 149.20476790144863,
+      "std_reward": 125.12910457836244
+    },
+    {
+      "timestep": 231424,
+      "mean_reward": 189.52398921867564,
+      "std_reward": 88.24787202524507
+    },
+    {
+      "timestep": 241664,
+      "mean_reward": 233.49905547571808,
+      "std_reward": 35.6211585030208
+    },
+    {
+      "timestep": 251904,
+      "mean_reward": 137.6160036142597,
+      "std_reward": 122.23474303268617
+    },
+    {
+      "timestep": 260096,
+      "mean_reward": 193.32358799802506,
+      "std_reward": 103.75944724273405
+    },
+    {
+      "timestep": 270336,
+      "mean_reward": 189.9338850432043,
+      "std_reward": 90.30672562801418
+    },
+    {
+      "timestep": 280576,
+      "mean_reward": 233.7483535521204,
+      "std_reward": 14.973954845031558
+    },
+    {
+      "timestep": 290816,
+      "mean_reward": 172.36145370864392,
+      "std_reward": 114.88932696001105
+    },
+    {
+      "timestep": 300000,
+      "mean_reward": 185.85249081362312,
+      "std_reward": 100.10932432884195
+    }
+  ]
+}
